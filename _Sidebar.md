@@ -1,1 +1,1 @@
-[LuomingXu](http://github/LuomingXu)
+[LuomingXu](https://github.com/LuomingXu)
