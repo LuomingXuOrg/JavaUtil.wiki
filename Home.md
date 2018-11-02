@@ -12,12 +12,12 @@
 - [框架文件生成](#框架文件生成)
 - [排序](#排序)
 - [Entity转化](#entity转化)
+- [Aspect](#aspect)
 - [依赖](#依赖)
-    - [maven](#maven)
-    - [gradle](#gradle)
+     - [maven](#maven)
+     - [gradle](#gradle)
 
-<!-- TOC -->
-
+<!-- /TOC -->
 #### 密码
 
 在网上找的一个密码加密的java实现, 采用的pbkdf2算法, 写的挺全面<br>
@@ -49,6 +49,19 @@ List<T>, 这个类可以根据T里面的一个字段名来对这个list进行排
 List<T> list = new ArrayList<>();
 //指定要排序的字段名; desc, asc
 SortUtil.doSort(new Sort(String fieldName, Direction direction), list);
+```
+
+#### Aspect
+
+将如下代码添加在启动类里面, 并在需要的方法上面加上
+<a href=https://github.com/LuomingXuOrg/JavaUtil/blob/master/src/main/java/com/github/luomingxuorg/javaUtil/Annotation/EnableAspectScope.java>@EnableAspectScope</a>
+
+```java
+@Bean
+public AspectLog aspectLog()
+{
+    return new AspectLog();
+}
 ```
 
 #### 依赖
